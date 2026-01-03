@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+    font-size: 14px;
+    background-color: hsl(0, 0%, 8%);
+    color: hsl(0, 0%, 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+.card {
+    background-color: hsl(0, 0%, 12%);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+    width: 450px;
+    text-align: center;
+    height: auto;
+}
+
+.card img {
+    border-radius: 50%;
+    width: 120px;
+    margin-bottom: 0;
+}
+
+h1 {
+    color: white;
+    margin-top: 40px;
+    margin-bottom: 0;
+}
+
+.localizacao {
+    color: hsl(75, 94%, 57%);
+    margin-top: 5px;
+}
+
+.descricao {
+    color: rgb(189, 189, 189);
+}
+
+.links a {
+    border-radius: 10px;
+    width: 330px;
+    height: 50px;
+    background-color: hsl(0, 0%, 20%);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    display: block;
+    padding: 15px;
+    margin: 15px;
+}
+
+.links a:hover {
+    background-color: hsl(75, 94%, 57%);
+    color: hsl(0, 0%, 8%);
+}
